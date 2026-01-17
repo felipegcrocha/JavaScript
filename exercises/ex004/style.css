@@ -1,0 +1,9 @@
+body {
+    background-color: black;
+    color: white;
+    font: normal 20pt Arial;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: auto;
+}

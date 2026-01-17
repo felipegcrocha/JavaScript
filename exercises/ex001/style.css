@@ -1,0 +1,14 @@
+body {
+    background-color: black;
+    color: white;
+    font: normal 20pt Arial;
+}
+
+div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    background-color: rgb(61, 61, 61);
+}
